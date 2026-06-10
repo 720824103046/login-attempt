@@ -1,0 +1,19 @@
+2026-06-10 10:55:26,093 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 10:55:26,093 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 10:55:26,095 - werkzeug - INFO -  * Restarting with stat
+2026-06-10 10:55:26,271 - werkzeug - WARNING -  * Debugger is active!
+2026-06-10 10:55:26,279 - werkzeug - INFO -  * Debugger PIN: 672-033-850
+2026-06-10 10:55:41,878 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:55:41] "[33mGET / HTTP/1.1[0m" 404 -
+2026-06-10 10:55:41,898 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:55:41] "[33mGET /apple-touch-icon-precomposed.png HTTP/1.1[0m" 404 -
+2026-06-10 10:55:41,983 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:55:41] "[33mGET /apple-touch-icon.png HTTP/1.1[0m" 404 -
+2026-06-10 10:55:42,075 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:55:42] "[33mGET / HTTP/1.1[0m" 404 -
+2026-06-10 10:57:18,370 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:57:18] "[35m[1mPOST /api/register HTTP/1.1[0m" 201 -
+2026-06-10 10:57:37,471 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 10:57:37] "POST /api/login HTTP/1.1" 200 -
+2026-06-10 11:00:49,421 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:00:49] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2026-06-10 11:01:14,976 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:01:14] "[31m[1mPOST /api/login HTTP/1.1[0m" 400 -
+2026-06-10 11:01:52,581 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:01:52] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2026-06-10 11:02:32,494 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:02:32] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2026-06-10 11:03:06,494 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:03:06] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2026-06-10 11:03:54,007 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:03:54] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2026-06-10 11:04:03,381 - werkzeug - INFO - 127.0.0.1 - - [10/Jun/2026 11:04:03] "GET /api/check-lockout/testuser HTTP/1.1" 200 -
